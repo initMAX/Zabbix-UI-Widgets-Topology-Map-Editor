@@ -1,0 +1,30 @@
+01-regional.png:
+  en: "Washington, Prague and Tokyo. This example connects 31 devices with 36 links. Orange dashed lines mark backup paths. RX and TX are sample values."
+  cs: "Washington, Praha a Tokio. Ukázková mapa má 31 zařízení a 36 spojů. Oranžově jsou vyznačené záložní trasy. Hodnoty RX a TX jsou ilustrační."
+02-compact.png:
+  en: "The upper-left arrow restores the toolbar. The star remembers zoom and position for your account and widget in this browser."
+  cs: "Šipka vlevo nahoře vrátí lištu. Hvězdička si v tomto prohlížeči pamatuje přiblížení a polohu mapy pro váš účet a widget."
+03-overview.png:
+  en: "Start with an editable example containing seven devices and six links. The link speeds are illustrative."
+  cs: "Ukázka se sedmi zařízeními a šesti spoji je připravená k úpravám. Rychlosti jsou ilustrační popisky."
+04-map.png:
+  en: "Drag a monitored host from the sidebar to the canvas or reposition an existing device."
+  cs: "Přetáhněte monitorovaný host z levého panelu nebo změňte polohu zařízení na mapě."
+05-discovery.png:
+  en: "On Zabbix 7.0 or later, install the initMAX SNMP template or download the YAML. Optionally add RX and TX to LLDP and CDP links."
+  cs: "V Zabbixu 7.0 a novějším můžete šablonu SNMP od initMAX nainstalovat přímo nebo stáhnout jako YAML. U sousedů LLDP a CDP lze zapnout i RX a TX."
+06-picker.png:
+  en: "Choose a host group and select the switches that should use the template. Three switches are selected in this example."
+  cs: "Vyberte skupinu hostů a označte switche, ke kterým chcete připojit šablonu. V ukázce jsou vybrané tři."
+07-confirm.png:
+  en: "Review the selection. Execute now requests an immediate neighbour check after the template is linked."
+  cs: "Zkontrolujte výběr. Volba Execute now po připojení šablony požádá Zabbix o okamžitý sběr údajů o sousedech."
+08-traffic.png:
+  en: "Each link shows the port pair and both traffic directions measured on the named switch. The measurements are simulated."
+  cs: "U každé dvojice portů je vidět název měřeného switche, příjem RX a odesílání TX. Hodnoty pocházejí ze simulace."
+09-style.png:
+  en: "Choose a layer and set defaults for its icons, shapes, connections and problem indicators."
+  cs: "Pro vybranou vrstvu nastavte vzhled ikon, tvarů, spojů a označení problémů."
+10-settings.png:
+  en: "Set the widget name and refresh interval or pick an existing Zabbix map."
+  cs: "Zadejte název a interval aktualizace nebo vyberte existující mapu Zabbixu."
